@@ -1,35 +1,18 @@
-<img src="assets/header.svg" width="100%" alt="AVORA — Independent Builder. Build. Explore. Improve." />
+![header](assets/header.jpg)
 
-Building digital products, exploring new ideas, and improving one step at a time.
+### Avora
 
-I am an independent builder based in Indonesia. Most of my work lives outside this profile: a small AI API store, community bots, and personal automation that runs every day. This page is a quiet index of what is public.
+Hi, I'm Avora, from Indonesia. I build small things on the internet — mostly bots, a little shop, and tools for myself.
 
----
+I don't have a PC, so almost everything I run lives on Cloudflare Workers or a small server I can look after from my phone. If it can't be fixed from Android at 2am, it probably won't last long in my setup.
 
-### Selected work
+Things that are actually running right now:
 
-**[AVORA API](https://avora.gv.uy)** — A small store for AI API access with live catalogue, QRIS checkout, and automated delivery. Runs on Cloudflare Workers.
+- [AVORA API](https://avora.gv.uy) — my shop for AI API access. QRIS checkout, keys delivered automatically.
+- [MEOWL](https://discord.gg/Wf8v4UFGw9) — a Discord community I run, with its own bot for orders and a small coin economy.
+- Hermes — a Telegram agent I use every day, with memory and a few model fallbacks for when one provider dies.
+- CN-Router — a private gateway in front of the AI providers I use, mostly so I can see the logs in one place.
 
-**MEOWL Community** — A Discord community with its own bot: order panels, a coin economy, and a game-account marketplace. [Join the server](https://discord.gg/Wf8v4UFGw9).
+Older experiments that are still public: [cbbtc-race-bot-r5](https://github.com/avoraxyz/cbbtc-race-bot-r5), [makefun-skills](https://github.com/avoraxyz/makefun-skills), [gta6-twitch-ccu-forecast](https://github.com/avoraxyz/gta6-twitch-ccu-forecast). Most of my current code isn't here yet.
 
-**Hermes & CN-Router** — Personal AI tooling: a Telegram agent with memory and model fallbacks, and a private OpenAI-compatible gateway with provider pools and live request logs.
-
-**[cbbtc-race-bot-r5](https://github.com/avoraxyz/cbbtc-race-bot-r5)** — A TypeScript trading bot experiment that buys hourly dips in two rungs and scales out in two steps.
-
-**[makefun-skills](https://github.com/avoraxyz/makefun-skills)** — A playbook and skill set for scouting, building, and submitting agent bounties.
-
-**[gta6-twitch-ccu-forecast](https://github.com/avoraxyz/gta6-twitch-ccu-forecast)** — A Python forecaster for launch-day Twitch viewership, hour by hour.
-
----
-
-### Interests
-
-Bots and automation · AI APIs and gateways · Cloudflare Workers · TypeScript and Python · Community tooling · Small products that stay online
-
----
-
-### Contact
-
-[Website](https://avora.gv.uy) · [Discord](https://discord.gg/Wf8v4UFGw9) · [Telegram](https://t.me/aboutavora) · [Email](mailto:avorastr@gmail.com)
-
-<sub>AVORA — Build. Explore. Improve.</sub>
+You can find me on [Discord](https://discord.gg/Wf8v4UFGw9) or [Telegram](https://t.me/aboutavora), or just email [avorastr@gmail.com](mailto:avorastr@gmail.com).
